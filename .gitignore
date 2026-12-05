@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.local-tools/
+*.tsbuildinfo
+*.log
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db
+Desktop.ini
